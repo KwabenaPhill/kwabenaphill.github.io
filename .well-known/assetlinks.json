@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kwabenaphill.matchvision",
+        "sha256_cert_fingerprints": ["66:3B:47:FE:28:0A:00:95:93:D7:F9:C2:76:21:12:9B:54:78:E7:A0:3A:AC:CC:21:6C:82:06:AE:2B:F4:A3:C3"]
+      }
+    }]
